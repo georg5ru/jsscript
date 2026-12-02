@@ -41,38 +41,103 @@
           </header>
 
           <div class="game-grid">
-            <a class="game-card" href="#games" aria-label="Игра №1: Угадай число">
-              <div class="game-art" aria-hidden="true"><img src="assets/game-1.png" alt=""></div>
+            <a class="game-card" href="#game-guess" aria-label="Игра №1: Угадай число">
+              <div class="game-art" aria-hidden="true"><img src="img/Обложка карточки.png" alt=""></div>
               <div class="game-card__body"><span class="game-card__number">Игра №1</span><h3>Угадай число</h3></div>
             </a>
 
-            <a class="game-card" href="#games" aria-label="Игра №2: Простая арифметика">
-              <div class="game-art" aria-hidden="true"><img src="assets/game-2.png" alt=""></div>
+            <a class="game-card" href="#game-arithmetic" aria-label="Игра №2: Простая арифметика">
+              <div class="game-art" aria-hidden="true"><img src="img/Обложка карточки-1.png" alt=""></div>
               <div class="game-card__body"><span class="game-card__number">Игра №2</span><h3>Простая арифметика</h3></div>
             </a>
 
-            <a class="game-card" href="#games" aria-label="Игра №3: Переверни текст">
-              <div class="game-art" aria-hidden="true"><img src="assets/game-3.png" alt=""></div>
+            <a class="game-card" href="#game-reverse" aria-label="Игра №3: Переверни текст">
+              <div class="game-art" aria-hidden="true"><img src="img/Обложка карточки-2.png" alt=""></div>
               <div class="game-card__body"><span class="game-card__number">Игра №3</span><h3>Переверни текст</h3></div>
             </a>
 
-            <a class="game-card" href="#games" aria-label="Игра №4: Камень, ножницы, бумага">
-              <div class="game-art" aria-hidden="true"><img src="assets/game-4.png" alt=""></div>
+            <a class="game-card" href="#game-rps" aria-label="Игра №4: Камень, ножницы, бумага">
+              <div class="game-art" aria-hidden="true"><img src="img/Обложка карточки-3.png" alt=""></div>
               <div class="game-card__body"><span class="game-card__number">Игра №4</span><h3>Камень, ножницы, бумага</h3></div>
             </a>
 
-            <a class="game-card" href="#games" aria-label="Игра №5: Простая викторина">
-              <div class="game-art" aria-hidden="true"><img src="assets/game-5.png" alt=""></div>
+            <a class="game-card" href="#game-quiz" aria-label="Игра №5: Простая викторина">
+              <div class="game-art" aria-hidden="true"><img src="img/Обложка карточки-4.png" alt=""></div>
               <div class="game-card__body"><span class="game-card__number">Игра №5</span><h3>Простая викторина</h3></div>
             </a>
 
-            <a class="game-card" href="#games" aria-label="Игра №6: Генератор случайных цветов">
-              <div class="game-art" aria-hidden="true"><img src="assets/game-6.png" alt=""></div>
+            <a class="game-card" href="#game-colors" aria-label="Игра №6: Генератор случайных цветов">
+              <div class="game-art" aria-hidden="true"><img src="img/Обложка карточки-5.png" alt=""></div>
               <div class="game-card__body"><span class="game-card__number">Игра №6</span><h3>Генератор случайных цветов</h3></div>
             </a>
           </div>
         </div>
       </section>
+
+      <section class="mini-games" aria-labelledby="mini-games-title">
+        <div class="mini-games__inner">
+          <h2 id="mini-games-title">Мини-игры</h2>
+          <div class="mini-game-list">
+            <article class="mini-game" id="game-guess">
+              <div class="mini-game__content">
+                <h3>Угадай число</h3>
+                <p>Попробуй угадать случайное число от 1 до 100.</p>
+                <button class="button button--dark" type="button" data-game="guess">Играть!</button>
+              </div>
+              <img class="mini-game__image" src="img/Обложка карточки-6.png" alt="">
+            </article>
+
+            <article class="mini-game mini-game--reverse" id="game-arithmetic">
+              <div class="mini-game__content">
+                <h3>Простая арифметика</h3>
+                <p>Попробуй решить простые арифметические задачи.</p>
+                <button class="button button--dark" type="button" data-game="arithmetic">Играть!</button>
+              </div>
+              <img class="mini-game__image" src="img/Обложка карточки-8.png" alt="">
+            </article>
+
+            <article class="mini-game" id="game-reverse">
+              <div class="mini-game__content">
+                <h3>Переверни текст</h3>
+                <p>Введи текст — и посмотри, как он будет выглядеть наоборот.</p>
+                <button class="button button--dark" type="button" data-game="reverse">Играть!</button>
+              </div>
+              <img class="mini-game__image" src="img/Обложка карточки-10.png" alt="">
+            </article>
+
+            <article class="mini-game mini-game--reverse" id="game-rps">
+              <div class="mini-game__content">
+                <h3>Камень, ножницы, бумага</h3>
+                <p>Сыграй против компьютера в знакомую игру.</p>
+                <button class="button button--dark" type="button" data-game="rps">Играть!</button>
+              </div>
+              <img class="mini-game__image" src="img/Обложка карточки-7.png" alt="">
+            </article>
+
+            <article class="mini-game" id="game-quiz">
+              <div class="mini-game__content">
+                <h3>Простая викторина</h3>
+                <p>Проверь себя и ответь на вопрос викторины.</p>
+                <button class="button button--dark" type="button" data-game="quiz">Играть!</button>
+              </div>
+              <img class="mini-game__image" src="img/Обложка карточки-9.png" alt="">
+            </article>
+
+            <article class="mini-game mini-game--reverse" id="game-colors">
+              <div class="mini-game__content">
+                <h3>Генератор случайных цветов</h3>
+                <p>Сгенерируй случайный цвет и попробуй его применить.</p>
+                <button class="button button--dark" type="button" data-game="colors">Играть!</button>
+              </div>
+              <img class="mini-game__image" src="img/Обложка карточки-11.png" alt="">
+            </article>
+          </div>
+        </div>
+      </section>
     </main>
+    <footer class="footer">
+      <p>Все права защищены.</p>
+    </footer>
+    <script src="script.js"></script>
   </body>
 </html>
