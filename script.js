@@ -1,8 +1,21 @@
 const gameActions = {
   guess() {
-    const number = Math.ceil(Math.random() * 100);
-    const guess = prompt("Угадай число от 1 до 100.");
-    if (guess !== null) alert(Number(guess) === number ? "Угадал!" : `Не угадал. Было число ${number}.`);
+    const number = Math.floor(Math.random() * 100) + 1;
+
+    while (true) {
+      const input = prompt("Угадай число от 1 до 100.");
+      if (input === null) return;
+
+      const guess = Number(input);
+      if (!Number.isInteger(guess) || guess < 1 || guess > 100) {
+        alert("Введи целое число от 1 до 100.");
+      } else if (guess === number) {
+        alert("Угадал!");
+        return;
+      } else {
+        alert(guess < number ? "Загаданное число больше. Попробуй ещё раз." : "Загаданное число меньше. Попробуй ещё раз.");
+      }
+    }
   },
 
   arithmetic() {
