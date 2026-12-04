@@ -126,9 +126,9 @@ const quizOptions = document.querySelector("[data-quiz-options]");
 
 if (quizOptions) {
   const questions = [
-    { question: "Сколько будет 2 + 2?", options: ["3", "4", "5"], answer: "4" },
-    { question: "Какого цвета трава?", options: ["Синяя", "Зелёная", "Красная"], answer: "Зелёная" },
-    { question: "Сколько дней в неделе?", options: ["5", "6", "7"], answer: "7" },
+    { question: "Какой цвет небо?", options: ["Красный", "Синий", "Зелёный"], answer: "Синий" },
+    { question: "Сколько дней в неделе?", options: ["Шесть", "Семь", "Восемь"], answer: "Семь" },
+    { question: "Сколько у человека пальцев на одной руке?", options: ["Четыре", "Пять", "Шесть"], answer: "Пять" },
   ];
   const question = document.querySelector("[data-quiz-question]");
   const status = document.querySelector("[data-quiz-status]");
