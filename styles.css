@@ -130,7 +130,9 @@ a {
   padding: 0 20px;
   font-size: 11px;
   font-weight: 600;
+  font-family: inherit;
   text-decoration: none;
+  cursor: pointer;
   transition: color 160ms ease, background-color 160ms ease, transform 160ms ease;
 }
 
@@ -204,7 +206,7 @@ a {
 .games__inner {
   position: relative;
   z-index: 1;
-  width: min(1120px, calc(100% - 80px));
+  width: min(900px, calc(100% - 140px));
   margin: 0 auto;
 }
 
@@ -295,7 +297,7 @@ a {
 .mini-games__inner {
   position: relative;
   z-index: 1;
-  width: min(1120px, calc(100% - 80px));
+  width: min(900px, calc(100% - 140px));
   margin: 0 auto;
 }
 
