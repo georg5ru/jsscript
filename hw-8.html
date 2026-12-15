@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#202027">
+    <title>Задания по работе с DOM</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="hw-8.js" defer></script>
+  </head>
+  <body class="play-page">
+    <header class="play-header">
+      <a href="index.html">← На главную</a>
+      <h1>Задания по работе с DOM</h1>
+    </header>
+
+    <main class="playground">
+      <section class="play-game" data-task-one>
+        <h2>Задание 1. Скрытие и показ текста</h2>
+        <h1 id="toggle-heading">Этот заголовок можно скрыть</h1>
+        <button class="play-button" type="button" data-toggle-heading aria-expanded="true" aria-controls="toggle-heading">
+          Скрыть
+        </button>
+      </section>
+
+      <section class="play-game" data-task-two>
+        <h2>Задание 2. Изменение стиля элемента</h2>
+        <p data-color-text>Нажми кнопку, чтобы сделать этот текст синим.</p>
+        <button class="play-button" type="button" data-change-color>Изменить цвет</button>
+      </section>
+
+      <section class="play-game" data-task-three>
+        <h2>Задание 3. Динамическое изменение текста</h2>
+        <h1 data-change-heading>Исходный заголовок</h1>
+        <button class="play-button" type="button" data-change-text>Изменить текст</button>
+      </section>
+
+      <section class="play-game" data-task-four>
+        <h2>Задание 4. Поиск и изменение элементов по классу</h2>
+        <p class="description">Первое описание для задания 4.</p>
+        <p class="description">Второе описание для задания 4.</p>
+      </section>
+
+      <section class="play-game" data-task-five>
+        <h2>Задание 5. Работа с querySelectorAll</h2>
+        <p class="description">Описание для задания 5.</p>
+        <p>Этот абзац без класса description останется без изменений.</p>
+        <p class="description">Ещё одно описание для задания 5.</p>
+      </section>
+
+      <section class="play-game" data-task-six>
+        <h2>Задание 6. Добавление нового элемента в DOM</h2>
+        <button class="play-button" type="button" data-add-paragraph>Добавить элемент</button>
+      </section>
+
+      <section class="play-game" data-task-seven>
+        <h2>Задание 7. Удаление элемента</h2>
+        <p class="description">Первый абзац description в задании 7.</p>
+        <p class="description">Следующий абзац description.</p>
+        <button class="play-button" type="button" data-remove-paragraph>Удалить элемент</button>
+      </section>
+    </main>
+  </body>
+</html>
