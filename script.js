@@ -19,10 +19,39 @@ const gameActions = {
   },
 
   arithmetic() {
-    const first = Math.ceil(Math.random() * 10);
-    const second = Math.ceil(Math.random() * 10);
-    const answer = prompt(`${first} + ${second} = ?`);
-    if (answer !== null) alert(Number(answer) === first + second ? "Верно!" : "Неверно.");
+    const operations = ["+", "−", "×", "÷"];
+    const operation = operations[Math.floor(Math.random() * operations.length)];
+    let first;
+    let second;
+    let result;
+
+    switch (operation) {
+      case "+":
+        first = Math.floor(Math.random() * 20) + 1;
+        second = Math.floor(Math.random() * 20) + 1;
+        result = first + second;
+        break;
+      case "−":
+        first = Math.floor(Math.random() * 20) + 1;
+        second = Math.floor(Math.random() * 20) + 1;
+        if (second > first) [first, second] = [second, first];
+        result = first - second;
+        break;
+      case "×":
+        first = Math.floor(Math.random() * 12) + 1;
+        second = Math.floor(Math.random() * 12) + 1;
+        result = first * second;
+        break;
+      default:
+        second = Math.floor(Math.random() * 12) + 1;
+        result = Math.floor(Math.random() * 12) + 1;
+        first = second * result;
+    }
+
+    const answer = prompt(`${first} ${operation} ${second} = ?`);
+    if (answer !== null) {
+      alert(Number(answer) === result ? "Верно!" : `Неверно. Ответ: ${result}.`);
+    }
   },
 
   reverse() {
@@ -44,13 +73,27 @@ const gameActions = {
   },
 
   quiz() {
-    const answer = prompt("Сколько будет 2 + 2 × 2?");
-    if (answer !== null) alert(Number(answer) === 6 ? "Правильно!" : "Неверно. Ответ: 6.");
+    const questions = [
+      { question: "Сколько будет 2 + 2?", options: ["3", "4", "5"], answer: "4" },
+      { question: "Какого цвета трава?", options: ["Синяя", "Зелёная", "Красная"], answer: "Зелёная" },
+      { question: "Сколько дней в неделе?", options: ["5", "6", "7"], answer: "7" },
+    ];
+    let score = 0;
+
+    for (const [index, item] of questions.entries()) {
+      const options = item.options.map((option, optionIndex) => `${optionIndex + 1}. ${option}`).join("\n");
+      const answer = prompt(`Вопрос ${index + 1} из ${questions.length}\n${item.question}\n${options}\n\nВведи номер ответа.`);
+      if (answer === null) return;
+      if (item.options[Number(answer) - 1] === item.answer) score += 1;
+    }
+
+    alert(`Викторина завершена! Правильных ответов: ${score} из ${questions.length}.`);
   },
 
   colors() {
     const color = `#${Math.floor(Math.random() * 0x1000000).toString(16).padStart(6, "0")}`;
-    alert(`Твой случайный цвет: ${color}`);
+    document.body.style.backgroundColor = color;
+    alert(`Цвет фона изменён: ${color}`);
   },
 };
 
